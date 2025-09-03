@@ -1,0 +1,505 @@
+﻿<Project ToolsVersion="15.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{4904CF77-2DE9-4F65-9508-A22F01486E6A}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>TipicosYeams</RootNamespace>
+    <AssemblyName>TipicosYeams</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <UseIISExpress>true</UseIISExpress>
+    <Use64BitIISExpress />
+    <IISExpressSSLPort>44362</IISExpressSSLPort>
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="A56.jpg" />
+    <Content Include="Accesorio1.jpg" />
+    <Content Include="Accesorio2.jpg" />
+    <Content Include="Accesorios.jpg" />
+    <Content Include="AcerNitro5.jpg" />
+    <Content Include="AntojitosDulces.aspx" />
+    <Content Include="AntojitosTipicos.aspx" />
+    <Content Include="AtolDeElote.aspx" />
+    <Content Include="Bebidas.aspx" />
+    <Content Include="Carrito.aspx" />
+    <Content Include="Cenas.aspx" />
+    <Content Include="contacto.aspx" />
+    <Content Include="Default.aspx" />
+    <Content Include="Desayunos.aspx" />
+    <Content Include="DesayunoTipico.aspx" />
+    <Content Include="EloteLoco.aspx" />
+    <Content Include="EmpanadasDePlatano.aspx" />
+    <Content Include="Finalizarcompra.aspx" />
+    <Content Include="Gamer1.jpg" />
+    <Content Include="gaming.jpg" />
+    <Content Include="Home Office.jpg" />
+    <Content Include="HPVictus.jpg" />
+    <Content Include="Login.aspx" />
+    <Content Include="Logo.jpeg" />
+    <Content Include="Nosotros.aspx" />
+    <Content Include="Note.jpg" />
+    <Content Include="Note10.jpg" />
+    <Content Include="Nuegados.aspx" />
+    <Content Include="PanesConPollo.aspx" />
+    <Content Include="PupusasDeFrijol.aspx" />
+    <Content Include="RecogerSucursal.aspx" />
+    <None Include="Resources\3.png" />
+    <Content Include="Red.jpg" />
+    <Content Include="Registro.aspx" />
+    <Content Include="Reservaciones.aspx" />
+    <Content Include="Resources\00.jpg" />
+    <Content Include="Resources\000.jpg" />
+    <Content Include="Resources\111.jpg" />
+    <Content Include="Resources\55.jpg" />
+    <Content Include="Resources\88\AudifonosAirpod.webp" />
+    <Content Include="Resources\88\verde" />
+    <None Include="Resources\Mision.bmp" />
+    <Content Include="Resources\88\0.jpg" />
+    <Content Include="Resources\88\1.jpg" />
+    <Content Include="Resources\88\10.jpg" />
+    <Content Include="Resources\88\11.jpg" />
+    <Content Include="Resources\88\2.png" />
+    <Content Include="Resources\88\4.jpg" />
+    <Content Include="Resources\88\5.jpg" />
+    <Content Include="Resources\88\6.jpg" />
+    <Content Include="Resources\88\66.jpg" />
+    <Content Include="Resources\88\7pro.jpg" />
+    <Content Include="Resources\88\8.jpg" />
+    <Content Include="Resources\88\9.jpg" />
+    <Content Include="Resources\88\a16.jpg" />
+    <Content Include="Resources\88\a9.jpg" />
+    <Content Include="Resources\88\aa.jpg" />
+    <Content Include="Resources\88\acer.jpg" />
+    <Content Include="Resources\88\au.jpg" />
+    <Content Include="Resources\88\audifonos1.jpg" />
+    <Content Include="Resources\88\azul.jpg" />
+    <Content Include="Resources\88\dell.jpg" />
+    <Content Include="Resources\88\e16.jpg" />
+    <Content Include="Resources\88\g.jpg" />
+    <Content Include="Resources\88\hdmi.jpg" />
+    <Content Include="Resources\88\hp.jpg" />
+    <Content Include="Resources\88\impresora termica.jpg" />
+    <Content Include="Resources\88\impresora.jpg" />
+    <Content Include="Resources\88\iphone.jpg" />
+    <Content Include="Resources\cable.jpg" />
+    <Content Include="Resources\camara.jpg" />
+    <Content Include="Resources\hh.jpg" />
+    <Content Include="Resources\j.jpg" />
+    <Content Include="Resources\88\jax.jpg" />
+    <Content Include="Resources\88\k.jpg" />
+    <Content Include="Resources\88\lite.jpg" />
+    <Content Include="Resources\88\litee.jpg" />
+    <Content Include="Resources\88\ll.jpg" />
+    <Content Include="Resources\88\m.jpg" />
+    <Content Include="Resources\88\mac.jpg" />
+    <Content Include="Resources\88\mando.jpg" />
+    <Content Include="Resources\88\mate.jpg" />
+    <Content Include="Resources\88\memoria.jpg" />
+    <Content Include="Resources\88\mm.jpg" />
+    <Content Include="Resources\88\mou2.jpg" />
+    <Content Include="Resources\88\mouse.jpg" />
+    <Content Include="Resources\88\negro.jpg" />
+    <Content Include="Resources\88\note 10.jpg" />
+    <Content Include="Resources\88\p.jpg" />
+    <Content Include="Resources\88\pad2.jpg" />
+    <Content Include="Resources\88\po.jpg" />
+    <Content Include="Resources\88\pro.jpg" />
+    <Content Include="Resources\jbl.jpg" />
+    <Content Include="Resources\life.jpg" />
+    <Content Include="Resources\ms.jpg" />
+    <Content Include="Resources\pi.jpg" />
+    <Content Include="Resources\re.jpg" />
+    <Content Include="Resources\88\s24.jpg" />
+    <Content Include="Resources\88\s5.jpg" />
+    <Content Include="Resources\88\s8.jpg" />
+    <Content Include="Resources\88\se.jpg" />
+    <Content Include="Resources\88\t1.jpg" />
+    <Content Include="Resources\88\t2.jpg" />
+    <Content Include="Resources\88\t3.jpg" />
+    <Content Include="Resources\88\tab10.jpg" />
+    <Content Include="Resources\88\teclado.jpg" />
+    <Content Include="Resources\88\tipo c.jpg" />
+    <Content Include="Resources\88\tuf.jpg" />
+    <Content Include="Resources\88\uu.jpg" />
+    <Content Include="Resources\88\vv.jpg" />
+    <Content Include="Resources\88\w - copia.jpg" />
+    <Content Include="Resources\88\w.jpg" />
+    <Content Include="Resources\88\x.jpg" />
+    <Content Include="Resources\88\xbox.jpg" />
+    <Content Include="Resources\88\xiaomi 14.jpg" />
+    <Content Include="Resources\88\yy.jpg" />
+    <Content Include="Resources\88\yyy.jpg" />
+    <Content Include="Resources\88\yyyy.jpg" />
+    <Content Include="Resources\Cliente-1.jpg" />
+    <Content Include="Resources\Cliente-2.jpg" />
+    <Content Include="Resources\Cliente-3.jpg" />
+    <Content Include="Resources\Foto-Edgar.jpeg" />
+    <Content Include="Resources\Foto-Felipe.jpeg" />
+    <Content Include="Resources\Historia.jpg" />
+    <Content Include="Resources\mision-corre.jpg" />
+    <Content Include="Resources\mision.jpg" />
+    <Content Include="Resources\restaurante-contrata-abuelitas-125156-1024x576.jpg" />
+    <Content Include="Resources\router.jpg" />
+    <Content Include="Resources\sma.jpg" />
+    <Content Include="Resources\sol.jpg" />
+    <Content Include="Resources\sou.jpg" />
+    <Content Include="Resources\ta.jpg" />
+    <Content Include="Resources\tintas.jpg" />
+    <Content Include="Resources\Vision-corre.jpg" />
+    <Content Include="Resources\Vision.jpg" />
+    <Content Include="servicios.aspx" />
+    <Content Include="SopaDePata.aspx" />
+    <Content Include="TamalesDeElote.aspx" />
+    <Content Include="Torre.jpg" />
+    <Content Include="Torre1.jpg" />
+    <Content Include="Vision.jpg" />
+    <Content Include="Vision1.jpg" />
+    <Content Include="YocaFrita.aspx" />
+    <None Include="Resources\logoTramparente.png" />
+    <None Include="Resources\logoBlaco.png" />
+    <None Include="Resources\pupusass.png" />
+    <None Include="Resources\horchata.jpg" />
+    <None Include="Resources\horchatas.png" />
+    <Content Include="Estilos.css" />
+    <Content Include="HorchataDeMorro.aspx" />
+    <Content Include="Pupusas.aspx" />
+    <Content Include="PupusasDeQueso.aspx" />
+    <None Include="Resources\ATOL DE ELOTE.jpg" />
+    <None Include="Resources\DESAYUNO TIPICO.jpg" />
+    <None Include="Resources\ELOTE LOCO.jpg" />
+    <None Include="Resources\EMPANADAAS DE PLATANO.jpg" />
+    <None Include="Resources\horchata-1-FP-500x500.jpg" />
+    <None Include="Resources\NUEGADOS DE YUCA.jpg" />
+    <None Include="Resources\PANES CON POLLO.jpg" />
+    <None Include="Resources\Sopa de pata.jpg" />
+    <None Include="Resources\TAMALES DE ELOTE.jpg" />
+    <None Include="Resources\YUCA FRITA CON CHICHARRON.jpg" />
+    <None Include="Resources\AntijitosTipicos.jpg" />
+    <None Include="Resources\AntojitosDulces.jpg" />
+    <None Include="Resources\cenas.jpeg" />
+    <None Include="Resources\pupusassss.jfif" />
+    <None Include="Resources\pupusassss.jpg" />
+    <Content Include="Web.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AntojitosDulces.aspx.cs">
+      <DependentUpon>AntojitosDulces.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AntojitosDulces.aspx.designer.cs">
+      <DependentUpon>AntojitosDulces.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AntojitosTipicos.aspx.cs">
+      <DependentUpon>AntojitosTipicos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AntojitosTipicos.aspx.designer.cs">
+      <DependentUpon>AntojitosTipicos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="AtolDeElote.aspx.cs">
+      <DependentUpon>AtolDeElote.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="AtolDeElote.aspx.designer.cs">
+      <DependentUpon>AtolDeElote.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Bebidas.aspx.cs">
+      <DependentUpon>Bebidas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Bebidas.aspx.designer.cs">
+      <DependentUpon>Bebidas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Carrito.aspx.cs">
+      <DependentUpon>Carrito.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Carrito.aspx.designer.cs">
+      <DependentUpon>Carrito.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Cenas.aspx.cs">
+      <DependentUpon>Cenas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Cenas.aspx.designer.cs">
+      <DependentUpon>Cenas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="contacto.aspx.cs">
+      <DependentUpon>contacto.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="contacto.aspx.designer.cs">
+      <DependentUpon>contacto.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="CRUD.cs" />
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Desayunos.aspx.cs">
+      <DependentUpon>Desayunos.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Desayunos.aspx.designer.cs">
+      <DependentUpon>Desayunos.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="DesayunoTipico.aspx.cs">
+      <DependentUpon>DesayunoTipico.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="DesayunoTipico.aspx.designer.cs">
+      <DependentUpon>DesayunoTipico.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EloteLoco.aspx.cs">
+      <DependentUpon>EloteLoco.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EloteLoco.aspx.designer.cs">
+      <DependentUpon>EloteLoco.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="EmpanadasDePlatano.aspx.cs">
+      <DependentUpon>EmpanadasDePlatano.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="EmpanadasDePlatano.aspx.designer.cs">
+      <DependentUpon>EmpanadasDePlatano.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Finalizarcompra.aspx.cs">
+      <DependentUpon>Finalizarcompra.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Finalizarcompra.aspx.designer.cs">
+      <DependentUpon>Finalizarcompra.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="HorchataDeMorro.aspx.cs">
+      <DependentUpon>HorchataDeMorro.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="HorchataDeMorro.aspx.designer.cs">
+      <DependentUpon>HorchataDeMorro.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Nosotros.aspx.cs">
+      <DependentUpon>Nosotros.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Nosotros.aspx.designer.cs">
+      <DependentUpon>Nosotros.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Nuegados.aspx.cs">
+      <DependentUpon>Nuegados.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Nuegados.aspx.designer.cs">
+      <DependentUpon>Nuegados.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PaginaMaestra.Master.cs">
+      <DependentUpon>PaginaMaestra.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PaginaMaestra.Master.designer.cs">
+      <DependentUpon>PaginaMaestra.Master</DependentUpon>
+    </Compile>
+    <Compile Include="PanesConPollo.aspx.cs">
+      <DependentUpon>PanesConPollo.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PanesConPollo.aspx.designer.cs">
+      <DependentUpon>PanesConPollo.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Pupusas.aspx.cs">
+      <DependentUpon>Pupusas.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Pupusas.aspx.designer.cs">
+      <DependentUpon>Pupusas.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PupusasDeFrijol.aspx.cs">
+      <DependentUpon>PupusasDeFrijol.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PupusasDeFrijol.aspx.designer.cs">
+      <DependentUpon>PupusasDeFrijol.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="PupusasDeQueso.aspx.cs">
+      <DependentUpon>PupusasDeQueso.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="PupusasDeQueso.aspx.designer.cs">
+      <DependentUpon>PupusasDeQueso.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="RecogerSucursal.aspx.cs">
+      <DependentUpon>RecogerSucursal.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="RecogerSucursal.aspx.designer.cs">
+      <DependentUpon>RecogerSucursal.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Registro.aspx.cs">
+      <DependentUpon>Registro.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Registro.aspx.designer.cs">
+      <DependentUpon>Registro.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Reservaciones.aspx.cs">
+      <DependentUpon>Reservaciones.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Reservaciones.aspx.designer.cs">
+      <DependentUpon>Reservaciones.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="servicios.aspx.cs">
+      <DependentUpon>servicios.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="servicios.aspx.designer.cs">
+      <DependentUpon>servicios.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="SopaDePata.aspx.cs">
+      <DependentUpon>SopaDePata.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="SopaDePata.aspx.designer.cs">
+      <DependentUpon>SopaDePata.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="TamalesDeElote.aspx.cs">
+      <DependentUpon>TamalesDeElote.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="TamalesDeElote.aspx.designer.cs">
+      <DependentUpon>TamalesDeElote.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="YocaFrita.aspx.cs">
+      <DependentUpon>YocaFrita.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="YocaFrita.aspx.designer.cs">
+      <DependentUpon>YocaFrita.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <Content Include="PaginaMaestra.Master" />
+    <None Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+    <None Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>54951</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>https://localhost:44362/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>Este proyecto hace referencia a los paquetes NuGet que faltan en este equipo. Use la restauración de paquetes NuGet para descargarlos. Para obtener más información, consulte http://go.microsoft.com/fwlink/?LinkID=322105. El archivo que falta es {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.2.0.1\build\net46\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
